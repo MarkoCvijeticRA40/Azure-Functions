@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "appInsights1": {
+      "type": "appInsights.sdk"
+    },
+    "storage1": {
+      "type": "storage.emulator",
+      "connectionId": "AzureWebJobsStorage"
+    },
+    "secrets1": {
+      "type": "secrets.user"
+    },
+    "storage2": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.ServiceLinker/locations/canadacentral/connectors/azurefunctions_6C156D61DA, /subscriptions/54574848-1d47-4554-a8e9-aa7537af5d29/resourceGroups/Bite-rush/providers/Microsoft.ServiceLinker/locations/canadacentral/connectors/azurefunctions_8C43C617E3",
+      "secretStore": "LocalSecretsFile",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Storage/storageAccounts/biterushstorageaccount",
+      "type": "storage.azure",
+      "connectionId": "azurefunctions",
+      "dynamicId": null
+    }
+  }
+}
